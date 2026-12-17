@@ -13,11 +13,11 @@ crate-type = ["staticlib", "rlib"] # staticlib = for emulator, rlib = so integra
 [dependencies]
 capstone = "0.14.0"
 proc-bitfield = "0.5.2"
-itertools = "0.15.0"
+itertools = "0.16.0"
 dgbir = { path = "./dgbir" }
 log = "0.4.28"
 env_logger = "0.11.8"
 derive_builder = "0.20.2"
 
 [build-dependencies]
-bindgen = "0.72.1"
+bindgen = "0.73.0"
